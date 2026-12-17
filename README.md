@@ -6,9 +6,13 @@ The most important things in a rural or off-grid home are often the hardest to l
 
 Casa Lista connects cheap sensors on that infrastructure to a team of Gemini agents. The agents read the sensor streams together with local weather and grid conditions, work out what is actually happening, decide how serious it is, and alert the owner in their own language with a specific next step. Anything that changes the house, like shutting a valve or shedding a load, is proposed by an agent and runs only after the owner approves it.
 
-Open source so anyone can build it themselves, plus a paid install service for everyone who can't. Our first market is rural El Salvador.
+Casa Lista is offered as a paid install service, with DIY steps for owners who want to handle the simple parts themselves. Our first market is rural El Salvador.
 
 Built solo by Marlon Fuentes at the Build with Gemini 4 NYC Hackathon (November 21, 2026). All code in this repo was written during the event.
+
+## Pitch deck
+
+📄 [Casa Lista — Deploy pitch deck (PDF)](docs/Casa-Lista-Deploy-Pitch-Deck.pdf)
 
 ## What it watches
 
@@ -97,4 +101,4 @@ uvicorn app:app --host 0.0.0.0 --port 8000
 
 ## License
 
-Apache-2.0
+Copyright © 2026 Marlon Fuentes. All rights reserved. This code is shared for viewing only and is not open source. See [LICENSE](LICENSE).
