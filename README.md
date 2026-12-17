@@ -10,6 +10,10 @@ Open source so anyone can build it themselves, plus a paid install service for e
 
 Built solo by Marlon Fuentes at the Build with Gemini 4 NYC Hackathon (November 21, 2026). All code in this repo was written during the event.
 
+## Pitch deck
+
+📄 [Casa Lista — Deploy pitch deck (PDF)](docs/Casa-Lista-Deploy-Pitch-Deck.pdf)
+
 ## What it watches
 
 | Where | Sensor | What the agents catch |
